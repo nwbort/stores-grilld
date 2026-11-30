@@ -2051,7 +2051,7 @@
   },
   {
     "name": "Chirnside Park",
-    "address": "PAD P2D, Maroondah Highway, Chirnside Park",
+    "address": "239-241 Maroondah Highway, Chirnside Park, VIC",
     "phone": "+61386821880",
     "opening_hours": [
       {
@@ -6778,7 +6778,7 @@
   },
   {
     "name": "Rockingham",
-    "address": "Rockingham Shopping Centre, 1 Council Ave, Rockingham",
+    "address": "Rockingham Shopping Centre, 1 Syren Street, Rockingham",
     "phone": "+61895274299",
     "opening_hours": [
       {
@@ -7031,7 +7031,7 @@
   },
   {
     "name": "Shellharbour",
-    "address": "2021a/211 Lake Entrance Rd, Shellharbour, NSW",
+    "address": "2021/211 Lake Entrance Rd, Shellharbour, NSW",
     "phone": "+61242956444",
     "opening_hours": [
       {
@@ -8454,32 +8454,32 @@
       },
       {
         "name": "Tuesday",
-        "description": "11AM - 9PM",
+        "description": "10AM - 9PM",
         "isClosed": false
       },
       {
         "name": "Wednesday",
-        "description": "11AM - 9PM",
+        "description": "10AM - 9PM",
         "isClosed": false
       },
       {
         "name": "Thursday",
-        "description": "11AM - 9PM",
+        "description": "10AM - 10PM",
         "isClosed": false
       },
       {
         "name": "Friday",
-        "description": "11AM - 10PM",
+        "description": "10AM - 10PM",
         "isClosed": false
       },
       {
         "name": "Saturday",
-        "description": "11AM - 10PM",
+        "description": "10AM - 10PM",
         "isClosed": false
       },
       {
         "name": "Sunday",
-        "description": "11AM - 9PM",
+        "description": "10AM - 9PM",
         "isClosed": false
       }
     ],
