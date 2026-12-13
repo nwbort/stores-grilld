@@ -5441,17 +5441,17 @@
     "opening_hours": [
       {
         "name": "Monday",
-        "description": "10AM - 7PM",
+        "description": "10AM - 9PM",
         "isClosed": false
       },
       {
         "name": "Tuesday",
-        "description": "10AM - 7PM",
+        "description": "10AM - 9PM",
         "isClosed": false
       },
       {
         "name": "Wednesday",
-        "description": "10AM - 7PM",
+        "description": "10AM - 9PM",
         "isClosed": false
       },
       {
@@ -5466,12 +5466,12 @@
       },
       {
         "name": "Saturday",
-        "description": "10AM - 7PM",
+        "description": "10AM - 9PM",
         "isClosed": false
       },
       {
         "name": "Sunday",
-        "description": "10AM - 7PM",
+        "description": "10AM - 9PM",
         "isClosed": false
       }
     ],
