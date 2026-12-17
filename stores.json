@@ -1,5 +1,49 @@
 [
   {
+    "name": "245 Albert Street",
+    "address": "245 Albert Street, Brisbane, QLD",
+    "phone": "+61731103399",
+    "opening_hours": [
+      {
+        "name": "Monday",
+        "description": "10AM - 11PM",
+        "isClosed": false
+      },
+      {
+        "name": "Tuesday",
+        "description": "10AM - 11PM",
+        "isClosed": false
+      },
+      {
+        "name": "Thursday",
+        "description": "10AM - 1AM",
+        "isClosed": false
+      },
+      {
+        "name": "Friday",
+        "description": "10AM - 1AM",
+        "isClosed": false
+      },
+      {
+        "name": "Saturday",
+        "description": "10AM - 1AM",
+        "isClosed": false
+      },
+      {
+        "name": "Sunday",
+        "description": "10AM - 11PM",
+        "isClosed": false
+      }
+    ],
+    "url": "https://grilld.com.au/restaurants/queensland/245-albert-st",
+    "description": null,
+    "services": [
+      "Pick Up"
+    ],
+    "latitude": null,
+    "longitude": null
+  },
+  {
     "name": "Albury",
     "address": "460 Dean St, Albury, NSW",
     "phone": "+61260215702",
