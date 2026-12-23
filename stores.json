@@ -31,7 +31,7 @@
       },
       {
         "name": "Sunday",
-        "description": "10AM - 1AM",
+        "description": "10AM - 11AM",
         "isClosed": false
       }
     ],
@@ -50,7 +50,7 @@
     "opening_hours": [
       {
         "name": "Monday",
-        "description": "10AM - 9PM",
+        "description": "10AM - 8PM",
         "isClosed": false
       },
       {
