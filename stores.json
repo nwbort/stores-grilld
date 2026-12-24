@@ -31,7 +31,7 @@
       },
       {
         "name": "Sunday",
-        "description": "10AM - 11AM",
+        "description": "10AM - 11PM",
         "isClosed": false
       }
     ],
@@ -382,7 +382,7 @@
       },
       {
         "name": "Thursday",
-        "description": "11AM - 9PM",
+        "description": "11AM - 8PM",
         "isClosed": false
       },
       {
@@ -1157,7 +1157,7 @@
       },
       {
         "name": "Saturday",
-        "description": "10AM - 9PM",
+        "description": "10AM - 10PM",
         "isClosed": false
       },
       {
@@ -4463,7 +4463,7 @@
       },
       {
         "name": "Thursday",
-        "description": "10AM - 11PM",
+        "description": "10AM - 9PM",
         "isClosed": false
       },
       {
