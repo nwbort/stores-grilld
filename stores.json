@@ -3818,22 +3818,27 @@
       },
       {
         "name": "Tuesday",
-        "description": "10AM - 10PM",
+        "description": "9AM - 10PM",
         "isClosed": false
       },
       {
         "name": "Wednesday",
-        "description": "10AM - 10PM",
+        "description": "9AM - 10PM",
         "isClosed": false
       },
       {
         "name": "Thursday",
-        "description": "10AM - 9PM",
+        "description": "9AM - 12PM",
+        "isClosed": false
+      },
+      {
+        "name": "Friday",
+        "description": "9AM - 10PM",
         "isClosed": false
       },
       {
         "name": "Saturday",
-        "description": "10AM - 9PM",
+        "description": "9AM - 10PM",
         "isClosed": false
       },
       {
