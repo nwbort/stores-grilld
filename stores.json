@@ -1226,12 +1226,12 @@
       },
       {
         "name": "Thursday",
-        "description": "10AM - 1AM",
+        "description": "10AM - 11PM",
         "isClosed": false
       },
       {
         "name": "Friday",
-        "description": "10AM - 10PM",
+        "description": "10AM - 11PM",
         "isClosed": false
       },
       {
@@ -2338,12 +2338,12 @@
       },
       {
         "name": "Friday",
-        "description": "10AM - 10PM",
+        "description": "9AM - 10PM",
         "isClosed": false
       },
       {
         "name": "Saturday",
-        "description": "10AM - 10PM",
+        "description": "9AM - 10PM",
         "isClosed": false
       },
       {
@@ -2438,7 +2438,7 @@
       },
       {
         "name": "Friday",
-        "description": "10AM - 10PM",
+        "description": "10AM - 11PM",
         "isClosed": false
       },
       {
@@ -3442,7 +3442,7 @@
       },
       {
         "name": "Friday",
-        "description": "11PM - 9PM",
+        "description": "10AM - 11PM",
         "isClosed": false
       },
       {
@@ -6127,7 +6127,7 @@
       },
       {
         "name": "Friday",
-        "description": "10AM - 10PM",
+        "description": "10AM - 11PM",
         "isClosed": false
       },
       {
@@ -7577,17 +7577,17 @@
       },
       {
         "name": "Thursday",
-        "description": "10AM - 1AM",
+        "description": "10AM - 11PM",
         "isClosed": false
       },
       {
         "name": "Friday",
-        "description": "10AM - 10PM",
+        "description": "10AM - 11PM",
         "isClosed": false
       },
       {
         "name": "Saturday",
-        "description": "10AM - 1AM",
+        "description": "10AM - 11PM",
         "isClosed": false
       },
       {
